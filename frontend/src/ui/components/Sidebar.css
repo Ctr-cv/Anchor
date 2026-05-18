@@ -1,0 +1,132 @@
+.side-panel {
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  min-height: calc(100vh - 48px);
+  padding: 22px;
+  position: sticky;
+  top: 24px;
+}
+
+.brand-module {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.brand-module strong {
+  display: block;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+.brand-module span,
+.status-cartridge span {
+  color: var(--muted);
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.brand-badge {
+  align-items: center;
+  background: var(--accent);
+  border-radius: 12px;
+  box-shadow:
+    4px 4px 8px rgb(166 50 60 / 42%),
+    -4px -4px 8px rgb(255 112 125 / 45%),
+    inset 1px 1px 0 rgb(255 255 255 / 36%);
+  color: var(--highlight);
+  display: flex;
+  font-size: 22px;
+  font-weight: 900;
+  height: 48px;
+  justify-content: center;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 24%);
+  width: 48px;
+}
+
+.nav-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.nav-key {
+  align-items: center;
+  background: var(--chassis);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  color: var(--ink);
+  display: flex;
+  font-weight: 800;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 14px;
+  text-decoration: none;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    color 150ms ease;
+}
+
+.nav-key span {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.nav-key:hover {
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.nav-key:active,
+.nav-key.active {
+  box-shadow: var(--shadow-pressed);
+  color: var(--accent);
+  transform: translateY(2px);
+}
+
+.status-cartridge {
+  background: var(--recessed);
+  border-radius: 16px;
+  margin-top: auto;
+  padding: 16px;
+}
+
+.status-cartridge p {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 10px 0 4px;
+}
+
+.status-cartridge strong {
+  display: block;
+  font-size: 24px;
+}
+
+@media (max-width: 1120px) {
+  .side-panel {
+    min-height: auto;
+    position: static;
+  }
+
+  .nav-stack {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .nav-key {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-stack {
+    grid-template-columns: 1fr;
+  }
+}

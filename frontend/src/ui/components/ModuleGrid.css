@@ -1,0 +1,38 @@
+.module-card {
+  border-radius: 18px;
+  min-height: 210px;
+  padding: 22px;
+  position: relative;
+  transition:
+    box-shadow 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.module-card:hover {
+  box-shadow: var(--shadow-floating);
+  transform: translateY(-4px);
+}
+
+.card-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0 22px;
+}
+
+.module-card h2 {
+  margin-bottom: 16px;
+}
+
+.module-card strong {
+  color: var(--ink);
+  display: block;
+  font-family: var(--mono);
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.module-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}

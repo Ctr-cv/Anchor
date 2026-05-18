@@ -1,0 +1,59 @@
+.activity-panel {
+  position: relative;
+}
+
+.activity-panel ol,
+.activity-panel ul {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.activity-panel ol li,
+.activity-panel ul li {
+  background: var(--recessed);
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.activity-panel ol li {
+  align-items: center;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 72px minmax(0, 1fr);
+  padding: 14px;
+}
+
+.activity-panel ol time {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-weight: 900;
+}
+
+.activity-panel ul li {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+}
+
+.activity-panel ul strong,
+.activity-panel ul span {
+  display: block;
+}
+
+.activity-panel ul strong {
+  margin-bottom: 3px;
+}
+
+.activity-panel ul span {
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .activity-panel ol li {
+    grid-template-columns: 1fr;
+  }
+}

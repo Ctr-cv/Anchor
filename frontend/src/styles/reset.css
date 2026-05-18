@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  background:
+    linear-gradient(rgb(45 52 54 / 4%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(45 52 54 / 4%) 1px, transparent 1px);
+  background-size: 42px 42px, 42px 42px;
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 72px);
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  max-width: 840px;
+  text-shadow: 0 1px 0 var(--highlight);
+}
+
+h2 {
+  font-size: 24px;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  text-shadow: 0 1px 0 var(--highlight);
+  text-transform: capitalize;
+}
